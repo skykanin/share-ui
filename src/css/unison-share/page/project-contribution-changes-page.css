@@ -710,6 +710,17 @@
 }
 
 @media only screen and (--u-viewport_max-lg) {
+  .project-contribution-changes-page .definition-changes {
+    /* cancel the .column padding so diffs go edge to edge */
+    margin-inline: -1.5rem;
+    
+    & .definition-change.card,
+    & .definition-change.card .definition-change-header {
+        border-radius: 0;
+        border-inline: 0;
+    }
+  }
+
   .project-contribution-page:has(.project-contribution-changes-page)
     .page-title {
     padding-top: 0.5rem;
