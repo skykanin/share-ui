@@ -713,11 +713,11 @@
   .project-contribution-changes-page .definition-changes {
     /* cancel the .column padding so diffs go edge to edge */
     margin-inline: -1.5rem;
-    
+
     & .definition-change.card,
     & .definition-change.card .definition-change-header {
-        border-radius: 0;
-        border-inline: 0;
+      border-radius: 0;
+      border-inline: 0;
     }
   }
 
